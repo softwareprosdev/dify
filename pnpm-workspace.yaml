@@ -87,7 +87,7 @@ catalog:
   '@formatjs/intl-localematcher': 0.9.0
   '@heroicons/react': 2.2.0
   '@hey-api/openapi-ts': 0.99.0
-  '@hono/node-server': 2.1.5
+  '@hono/node-server': 2.1.6
   '@iconify-json/heroicons': 1.2.3
   '@iconify-json/logos': 1.2.12
   '@iconify-json/ri': 1.2.10
@@ -199,8 +199,8 @@ catalog:
   fast-deep-equal: 3.1.3
   foxact: 0.3.12
   fuse.js: 7.5.0
-  happy-dom: 20.14.6
-  hono: 4.13.13
+  happy-dom: 21.0.4
+  hono: 4.13.16
   html-entities: 2.6.0
   html-to-image: 1.11.13
   i18next: 26.5.2
@@ -212,10 +212,10 @@ catalog:
   jotai-scope: 0.12.2
   jotai-tanstack-query: 0.11.0
   js-cookie: 3.0.8
-  js-yaml: 5.5.0
+  js-yaml: 5.5.1
   jsonc-eslint-parser: 3.3.0
   jsonschema: 1.5.0
-  katex: 0.17.0
+  katex: 0.18.2
   knip: 6.42.0
   ky: 2.2.0
   lexical: 0.47.0
@@ -226,7 +226,7 @@ catalog:
   mitt: 3.0.1
   motion: 13.5.1
   negotiator: 1.1.0
-  next: 16.4.2
+  next: 16.4.5
   next-themes: 0.4.6
   nuqs: 2.10.2
   open: 11.0.4
@@ -264,14 +264,14 @@ catalog:
   tsrs: 0.18.0-ts7.1.0-dev.20260929
   typescript: npm:@typescript/typescript6@6.0.2
   uglify-js: 3.19.3
-  undici: 7.30.0
+  undici: 7.30.1
   unist-util-visit: 5.1.0
   use-context-selector: 2.0.0
   uuid: 14.0.3
   vinext: 1.2.1
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
   vite-plugin-inspect: 12.1.0
-  vite-plus: 1.4.0
+  vite-plus: 1.5.1
   vitest: 5.0.5
   vitest-browser-react: 2.3.0
   vitest-canvas-mock: 1.2.0
